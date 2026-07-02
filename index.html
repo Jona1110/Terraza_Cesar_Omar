@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terraza Cesar Omar | Eventos y Alberca Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Terraza <span>Cesar Omar</span></a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="#inicio" class="nav__link active-link">Inicio</a></li>
+                    <li><a href="#instalaciones" class="nav__link">Instalaciones</a></li>
+                    <li><a href="#servicios" class="nav__link">¿Qué incluye?</a></li>
+                    <li><a href="#precios" class="nav__link">Precios</a></li>
+                    <li><a href="#contacto" class="nav__link nav__btn">Reservar</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="ri-close-line"></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class="ri-menu-line"></i></div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero section" id="inicio">
+            <div class="hero__container container grid">
+                <div class="hero__data">
+                    <h1 class="hero__title">El lugar perfecto para tus mejores momentos</h1>
+                    <p class="hero__description">
+                        Disfruta de una terraza moderna con alberca premium, áreas techadas climatizadas, barra elegante y todo el equipamiento necesario para que tu evento sea espectacular e inolvidable.
+                    </p>
+                    <a href="#contacto" class="button">Cotizar Evento <i class="ri-arrow-right-line"></i></a>
+                </div>
+                <div class="hero__img-wrapper">
+                    <img src="img/img1.jpeg" alt="Alberca Terraza Cesar Omar" class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery section" id="instalaciones">
+            <div class="container">
+                <span class="section__subtitle">Conoce el lugar</span>
+                <h2 class="section__title">Nuestras Instalaciones</h2>
+                
+                <div class="gallery__grid">
+                    <div class="gallery__item" onclick="openLightbox(0)">
+                        <img src="img/img2.jpeg" alt="Alberca y vista exterior de la terraza">
+                        <div class="gallery__overlay"><i class="ri-zoom-in-line"></i> Ver imagen</div>
+                    </div>
+                    <div class="gallery__item" onclick="openLightbox(1)">
+                        <img src="img/img3.png" alt="Salón interior mesas redondas y distribución">
+                        <div class="gallery__overlay"><i class="ri-zoom-in-line"></i> Ver imagen</div>
+                    </div>
+                    <div class="gallery__item" onclick="openLightbox(2)">
+                        <img src="img/img4.png" alt="Barra de granito y acabados elegantes">
+                        <div class="gallery__overlay"><i class="ri-zoom-in-line"></i> Ver imagen</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services section" id="servicios">
+            <div class="container">
+                <span class="section__subtitle">Comodidad Absoluta</span>
+                <h2 class="section__title">¿Qué incluye la renta?</h2>
+
+                <div class="services__container grid">
+                    <div class="services__card">
+                        <i class="ri-water-flash-line services__icon"></i>
+                        <h3 class="services__title">Alberca Premium</h3>
+                        <p class="services__description">Diseño contemporáneo con azulejo veneciano de alta calidad, iluminación LED nocturna y jacuzzi integrado.</p>
+                    </div>
+
+                    <div class="services__card">
+                        <i class="ri-home-4-line services__icon"></i>
+                        <h3 class="services__title">Área Techada</h3>
+                        <p class="services__description">Espacio cerrado amplio con excelente iluminación, perfecto para la distribución de mesas y pista de baile.</p>
+                    </div>
+
+                    <div class="services__card">
+                        <i class="ri-beer-line services__icon"></i>
+                        <h3 class="services__title">Barra de Granito</h3>
+                        <p class="services__description">Elegante barra adaptada para la preparación de bebidas y servicio de banquetes cómodamente.</p>
+                    </div>
+
+                    <div class="services__card">
+                        <i class="ri-umbrella-line services__icon"></i>
+                        <h3 class="services__title">Mobiliario de Exterior</h3>
+                        <p class="services__description">Sombrillas premium y juegos de mesas exteriores ideales para el área perimetral de la alberca.</p>
+                    </div>
+
+                    <div class="services__card">
+                        <i class="ri-team-line services__icon"></i>
+                        <h3 class="services__title">Capacidad y Confort</h3>
+                        <p class="services__description">Distribución versátil que incluye tanto mesas redondas elegantes como tablones rectangulares de servicio.</p>
+                    </div>
+
+                    <div class="services__card">
+                        <i class="ri-shield-check-line services__icon"></i>
+                        <h3 class="services__title">Privacidad Total</h3>
+                        <p class="services__description">Instalaciones completamente bardedas, seguras y exclusivas para ti y todos tus invitados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing section" id="precios">
+            <div class="container">
+                <span class="section__subtitle">Planes a tu medida</span>
+                <h2 class="section__title">Tarifas Disponibles</h2>
+
+                <div class="pricing__container grid">
+                    <div class="pricing__card">
+                        <h3 class="pricing__title">Día Familiar</h3>
+                        <div class="pricing__price">$3,500 <span>/ Evento</span></div>
+                        <p class="pricing__sub">Ideal para reuniones pequeñas o pasadías familiares.</p>
+                        <ul class="pricing__list">
+                            <li><i class="ri-checkbox-circle-line"></i> Uso de alberca (8 horas)</li>
+                            <li><i class="ri-checkbox-circle-line"></i> Mobiliario básico exterior</li>
+                            <li><i class="ri-checkbox-circle-line"></i> Acceso a barra y asador</li>
+                            <li class="disabled"><i class="ri-close-circle-line"></i> Mantelería premium</li>
+                        </ul>
+                        <a href="#contacto" class="button pricing__btn">Consultar fechas</a>
+                    </div>
+
+                    <div class="pricing__card pricing__card-active">
+                        <div class="pricing__badge">Más Popular</div>
+                        <h3 class="pricing__title">Evento Premium</h3>
+                        <div class="pricing__price">$6,000 <span>/ Evento</span></div>
+                        <p class="pricing__sub">Perfecto para cumpleaños y fiestas grandes.</p>
+                        <ul class="pricing__list">
+                            <li><i class="ri-checkbox-circle-line"></i> Uso total de instalaciones (10 hrs)</li>
+                            <li><i class="ri-checkbox-circle-line"></i> Mobiliario interior completo</li>
+                            <li><i class="ri-checkbox-circle-line"></i> Área exterior y sombrillas</li>
+                            <li><i class="ri-checkbox-circle-line"></i> Mantelería y limpieza incluida</li>
+                        </ul>
+                        <a href="#contacto" class="button pricing__btn">Reservar ahora</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contacto">
+            <div class="container">
+                <span class="section__subtitle">¿Listo para celebrar?</span>
+                <h2 class="section__title">Cotiza tu fecha y Ubicación</h2>
+                
+                <div class="contact__container grid">
+                    <div class="contact__data">
+                        <p class="contact__description">
+                            Llena el formulario para apartar tu fecha o visítanos directamente en nuestras instalaciones para conocer la terraza en persona.
+                        </p>
+                        <div class="contact__info">
+                            <div class="contact__info-item">
+                                <i class="ri-map-pin-line"></i>
+                                <div>
+                                    <h4>Ubicación</h4>
+                                    <p>Terraza Cesar Omar, El Salto, Jalisco, México</p>
+                                </div>
+                            </div>
+                            <div class="contact__info-item">
+                                <i class="ri-whatsapp-line"></i>
+                                <div>
+                                    <h4>WhatsApp Directo</h4>
+                                    <p>+52 3322961969</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact__map-wrapper">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14946.539313118972!2d-103.1964474882204!3d20.52119079999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842f4b95ce6a762d%3A0x9663053fcf391d37!2sTerraza%20Cesar%20Omar!5e0!3m2!1ses-419!2smx!4v1783008192254!5m2!1ses-419!2smx" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </div>
+
+                    <form class="contact__form" id="booking-form">
+                        <div class="form__group">
+                            <label class="form__label">Nombre Completo</label>
+                            <input type="text" id="form-name" required class="form__input" placeholder="Ej. Juan Pérez">
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Fecha del Evento</label>
+                            <input type="date" id="form-date" required class="form__input">
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Tipo de Paquete</label>
+                            <select id="form-package" class="form__input">
+                                <option value="Familiar">Día Familiar</option>
+                                <option value="Premium">Evento Premium</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Notas o dudas especiales</label>
+                            <textarea id="form-message" class="form__input form__textarea" placeholder="¿Cuántas personas asisten?, ¿Necesitas horas extra?"></textarea>
+                        </div>
+                        <button type="submit" class="button form__button">Enviar Solicitud <i class="ri-send-plane-line"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox__close" onclick="closeLightbox()">×</span>
+        <img class="lightbox__content" id="lightbox-img" alt="Vista ampliada">
+    </div>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <p class="footer__copy">© 2026 Terraza Cesar Omar. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
